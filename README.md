@@ -1,16 +1,17 @@
-## Hi there 👋
+# Rick | Front-End Developer & IA
 
-<!--
-**rickzinxxdev/rickzinxxdev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desenvolvedor de Recife, PE, construindo produtos reais com React, JavaScript, TypeScript e IA.
 
-Here are some ideas to get you started:
+## O que eu faço
+Front-End, Full-Stack, IA aplicada, DevOps e QA.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## O que eu construo
+- Wyll — assistente de IA pessoal
+- LeadsPay — plataforma para micro-SaaS brasileiros venderem por assinatura
+- AgencyOS — sistema para agências e lojas
+- Elos — ecossistema de identidade e comunidade
+
+## Tecnologias
+React, JavaScript, TypeScript, Firebase, APIs, agentes de IA, Git e GitHub.
+
+Instagram: https://www.instagram.com/rickzinxx.dev
